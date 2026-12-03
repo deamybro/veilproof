@@ -16,3 +16,20 @@ export { fingerprint, generateKeys, sign, verifySignature } from './sign'
 export type { PrivateSigningKey, SigningKeys } from './sign'
 export { groupTextItemsIntoLines } from './lines'
 export type { BoundingBox, Line, PdfTextItemLike } from './lines'
+export { planRedaction } from './redact'
+export type { RedactionPlan } from './redact'
+export {
+  SEAL_ATTACHMENT_NAME,
+  SEAL_VERSION,
+  createSeal,
+  parseSeal,
+  sealSigningPayload,
+  serializeSeal,
+} from './seal'
+export type {
+  ImageSealLeaf,
+  RedactedTextSealLeaf,
+  SealBundle,
+  SealLeaf,
+  VisibleTextSealLeaf,
+} from './seal'
