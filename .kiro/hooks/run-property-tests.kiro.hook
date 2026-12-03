@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "Run VeilProof invariants on engine save",
+  "description": "When any engine or test file is saved, run the property-based test suite and report any invariant failure.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["src/engine/**/*.ts", "tests/**/*.test.ts"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A VeilProof engine or test file changed. Run `npm test`. If any property test fails, show the smallest counterexample and do not continue until green."
+  }
+}

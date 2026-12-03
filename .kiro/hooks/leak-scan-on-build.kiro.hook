@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "No network calls in source",
+  "description": "Guards the client-side only steering rule.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["src/**/*.ts", "src/**/*.tsx"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Search src/ for fetch(, XMLHttpRequest, WebSocket, navigator.sendBeacon, or remote script/image URLs. Fail the check if any are found."
+  }
+}
