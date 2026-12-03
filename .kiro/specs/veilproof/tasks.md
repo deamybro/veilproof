@@ -2,7 +2,7 @@
 
 - [x] 1. Repo, MIT LICENSE, README with honest limits, `.kiro` committed (never gitignored)
 - [x] 2. Vite + React + TS scaffold, Vitest, fast-check
-- [ ] 3. `canonical.ts` + tests
+- [x] 3. `canonical.ts` + tests
 - [ ] 4. `merkle.ts` (leaf/root) + property tests P4, P5
 - [ ] 5. `sign.ts` Ed25519 + fingerprint + tests
 - [ ] 6. `lines.ts` grouping against 3 fixture PDFs (payslip, invoice, bank statement; generate with pdf-lib)

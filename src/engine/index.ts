@@ -1,2 +1,2 @@
-// Pure TypeScript engine exports are added task-by-task.
-export {}
+export { canonicalBytes, canonicalize } from './canonical'
+export type { CanonicalValue } from './canonical'
