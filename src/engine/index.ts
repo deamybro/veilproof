@@ -33,3 +33,7 @@ export type {
   SealLeaf,
   VisibleTextSealLeaf,
 } from './seal'
+export { buildSealedPdf } from './pdf'
+export type { SealedPageInput } from './pdf'
+export { verifyPdf } from './verify'
+export type { LeafStatus, LeafVerification, VerifyResult } from './verify'
