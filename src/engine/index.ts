@@ -12,3 +12,5 @@ export {
   sha256,
 } from './merkle'
 export type { ImageLeafInput, LeafInput, TextLeafInput } from './merkle'
+export { fingerprint, generateKeys, sign, verifySignature } from './sign'
+export type { PrivateSigningKey, SigningKeys } from './sign'
