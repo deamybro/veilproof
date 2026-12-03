@@ -9,7 +9,7 @@
 - [x] 7. `redact.ts` + `seal.ts`
 - [x] 8. `verify.ts` with per-leaf results
 - [x] 9. Property tests I1, I2, I3 (generate random secret strings, redact, assert absent from bytes and extracted text; mutate one char, assert failure names the leaf)
-- [ ] 10. UI: Redact tab (render, drag boxes snapped to lines, Burn & Seal, download)
+- [x] 10. UI: Redact tab (render, drag boxes snapped to lines, Burn & Seal, download)
 - [ ] 11. UI: Verify tab (drop, green/red states, tampered line highlight, signer fingerprint)
 - [ ] 12. Demo fixture: a "leaky" PDF with black rectangle over live text
 - [ ] 13. Deploy public HTTPS URL; confirm no network calls in devtools
