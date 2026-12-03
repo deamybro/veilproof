@@ -1,0 +1,39 @@
+# VeilProof
+
+VeilProof is a 100% client-side PDF redaction and integrity tool for Kiroween 2026. Drop a PDF, select sensitive lines, and use **Burn & Seal** to produce a new PDF whose redacted pixels and text are permanently removed. The output includes a cryptographic seal that lets the Verify tab detect changes to visible text or page images and identify the affected leaf.
+
+## What VeilProof proves
+
+- Redacted text is absent from the rebuilt output file.
+- Visible content has not changed since that output was sealed.
+- Per-leaf random salts prevent practical brute-force recovery of redacted values from their hashes.
+
+## Honest limits
+
+VeilProof does **not** prove that the original document was genuine. Anyone can seal a forged source. Authenticity requires a trusted issuer signature over the original document and an independently trusted issuer key fingerprint; that issuer flow is a stretch goal, not part of the core claim.
+
+The current scope has additional limits:
+
+- Scanned PDFs without a text layer can only be bound as page images; VeilProof does not perform OCR.
+- Redaction snaps to whole extracted text lines, not arbitrary characters or shapes.
+- Verification binds both the rebuilt page-image bytes and the invisible visible-only text layer. A mismatch in either makes the result invalid.
+- Missing, malformed, or unverifiable seals always produce a red result. There is no green default.
+
+## Privacy and architecture
+
+VeilProof runs entirely in the browser. It has no server, analytics, remote scripts, CDN assets, `fetch`, XHR, or WebSocket calls. PDF parsing and rendering use bundled dependencies. The pure TypeScript engine lives in `src/engine`; DOM, canvas, drag/drop, and download behavior live in `src/ui`.
+
+## Development
+
+The project is spec-driven. The source of truth is committed under `.kiro/`:
+
+- `.kiro/steering/veilproof-rules.md`
+- `.kiro/specs/veilproof/requirements.md`
+- `.kiro/specs/veilproof/design.md`
+- `.kiro/specs/veilproof/tasks.md`
+
+Build and test commands will be documented here as the scaffold lands.
+
+## License
+
+MIT
