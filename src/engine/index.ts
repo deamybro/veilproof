@@ -14,3 +14,5 @@ export {
 export type { ImageLeafInput, LeafInput, TextLeafInput } from './merkle'
 export { fingerprint, generateKeys, sign, verifySignature } from './sign'
 export type { PrivateSigningKey, SigningKeys } from './sign'
+export { groupTextItemsIntoLines } from './lines'
+export type { BoundingBox, Line, PdfTextItemLike } from './lines'

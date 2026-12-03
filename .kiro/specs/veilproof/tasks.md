@@ -5,7 +5,7 @@
 - [x] 3. `canonical.ts` + tests
 - [x] 4. `merkle.ts` (leaf/root) + property tests P4, P5
 - [x] 5. `sign.ts` Ed25519 + fingerprint + tests
-- [ ] 6. `lines.ts` grouping against 3 fixture PDFs (payslip, invoice, bank statement; generate with pdf-lib)
+- [x] 6. `lines.ts` grouping against 3 fixture PDFs (payslip, invoice, bank statement; generate with pdf-lib)
 - [ ] 7. `redact.ts` + `seal.ts`
 - [ ] 8. `verify.ts` with per-leaf results
 - [ ] 9. Property tests I1, I2, I3 (generate random secret strings, redact, assert absent from bytes and extracted text; mutate one char, assert failure names the leaf)
