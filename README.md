@@ -32,7 +32,12 @@ The project is spec-driven. The source of truth is committed under `.kiro/`:
 - `.kiro/specs/veilproof/design.md`
 - `.kiro/specs/veilproof/tasks.md`
 
-Build and test commands will be documented here as the scaffold lands.
+```bash
+npm install
+npm run dev
+npm test
+npm run build
+```
 
 ## License
 
