@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "demo:generate": "node scripts/generate-demo.mjs",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:property": "vitest run tests/properties"

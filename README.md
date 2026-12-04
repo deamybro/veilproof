@@ -23,6 +23,17 @@ The current scope has additional limits:
 
 VeilProof runs entirely in the browser. It has no server, analytics, remote scripts, CDN assets, `fetch`, XHR, or WebSocket calls. PDF parsing and rendering use bundled dependencies. The pure TypeScript engine lives in `src/engine`; DOM, canvas, drag/drop, and download behavior live in `src/ui`.
 
+## The copy-paste leak demo
+
+[`demo/leaky-redaction.pdf`](demo/leaky-redaction.pdf) is intentionally unsafe. It draws a black rectangle over the live bank-account text without removing that text from the PDF.
+
+1. Open the demo PDF in a viewer.
+2. Select all text and copy it.
+3. Paste into a text editor.
+4. The visually covered account number, `0042198831`, appears in the pasted text.
+
+That is the failure VeilProof prevents: the real output is rebuilt from burned page pixels and a visible-only invisible text layer, so redacted plaintext does not survive in content streams, metadata, or the seal.
+
 ## Development
 
 The project is spec-driven. The source of truth is committed under `.kiro/`:
