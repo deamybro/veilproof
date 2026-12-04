@@ -53,6 +53,6 @@ That distinction made the project better. Kiro's steering file did not just desc
 
 VeilProof is open source under MIT. Try the local-only app, inspect the committed `.kiro/` specifications and hooks, and use the leaky demo PDF to see why decorative redaction is not enough.
 
-- Live app: `ADD_AFTER_DEPLOY`
-- Source: `ADD_AFTER_REPO_PUBLISH`
+- Live app: https://deamybro.github.io/veilproof/
+- Source: https://github.com/deamybro/veilproof
 - Demo: `ADD_AFTER_VIDEO_UPLOAD`

@@ -2,6 +2,8 @@
 
 VeilProof is a 100% client-side PDF redaction and integrity tool for Kiroween 2026. Drop a PDF, select sensitive lines, and use **Burn & Seal** to produce a new PDF whose redacted pixels and text are permanently removed. The output includes a cryptographic seal that lets the Verify tab detect changes to visible text or page images and identify the affected leaf.
 
+**[Try VeilProof](https://deamybro.github.io/veilproof/)** · **[View the public source](https://github.com/deamybro/veilproof)**
+
 ## What VeilProof proves
 
 - Redacted text is absent from the rebuilt output file.

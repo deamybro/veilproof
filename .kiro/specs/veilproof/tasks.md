@@ -12,7 +12,7 @@
 - [x] 10. UI: Redact tab (render, drag boxes snapped to lines, Burn & Seal, download)
 - [x] 11. UI: Verify tab (drop, green/red states, tampered line highlight, signer fingerprint)
 - [x] 12. Demo fixture: a "leaky" PDF with black rectangle over live text
-- [ ] 13. Deploy public HTTPS URL; confirm no network calls in devtools
+- [x] 13. Deploy public HTTPS URL; confirm no network calls in devtools
 - [ ] 14. Stretch: X-Ray tab (R7)
 - [ ] 15. Stretch: issuer seal flow (R3.4)
 - [ ] 16. Demo video (<3 min), Kiro write-up (specs vs vibe split, 2 hooks, steering, PBT), blog post with Kiroween 2026 mention, submit early

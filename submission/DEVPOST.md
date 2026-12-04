@@ -80,6 +80,6 @@ VeilProof proves that selected text is absent from its rebuilt output and that v
 
 ## Links
 
-- Live app: `ADD_AFTER_DEPLOY`
-- Public source: `ADD_AFTER_REPO_PUBLISH`
+- Live app: https://deamybro.github.io/veilproof/
+- Public source: https://github.com/deamybro/veilproof
 - Demo video: `ADD_AFTER_VIDEO_UPLOAD`

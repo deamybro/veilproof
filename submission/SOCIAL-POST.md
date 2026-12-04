@@ -4,6 +4,6 @@ It burns selected lines out of page pixels, rebuilds the PDF with visible-only t
 
 My favorite thing about Kiro was turning security intent into repository-local guardrails. Steering fixed the claims and privacy boundary, specs defined three property-tested invariants, and hooks kept tests and the no-network rule active while I worked. That let me vibe-code the forensic UI without weakening the engine contract.
 
-Live: ADD_AFTER_DEPLOY
-Code: ADD_AFTER_REPO_PUBLISH
+Live: https://deamybro.github.io/veilproof/
+Code: https://github.com/deamybro/veilproof
 Demo: ADD_AFTER_VIDEO_UPLOAD
